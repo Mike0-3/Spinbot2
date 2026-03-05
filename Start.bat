@@ -1,0 +1,2 @@
+python SpinBot.py
+pause
